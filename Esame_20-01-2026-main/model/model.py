@@ -78,3 +78,5 @@ class Model:
 
         ricorsione([partenza], 0)
         return self.best_path, self.best_peso
+
+
